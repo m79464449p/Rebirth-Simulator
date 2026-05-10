@@ -1,0 +1,194 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "events",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "json": [
+    {
+      "id": "birth",
+      "title": "第 1 岁：重新开始",
+      "text": "你睁开眼，发现自己回到了人生最初的岔路口。家里条件普通，但这一次你还带着一点模糊的记忆。",
+      "artKey": "birth",
+      "options": [
+        {
+          "id": "observe",
+          "text": "安静观察这个世界",
+          "delta": {
+            "wisdom": 8,
+            "health": 2
+          },
+          "next": "childhood"
+        },
+        {
+          "id": "smile",
+          "text": "努力讨大家喜欢",
+          "delta": {
+            "charm": 8,
+            "wealth": 2
+          },
+          "next": "childhood"
+        }
+      ]
+    },
+    {
+      "id": "childhood",
+      "title": "第 8 岁：童年选择",
+      "text": "小学生活开始变得具体。你可以把放学后的时间投入学习、社交，或者偷偷做点小买卖。",
+      "artKey": "childhood",
+      "options": [
+        {
+          "id": "study",
+          "text": "认真学习，打牢基础",
+          "delta": {
+            "wisdom": 14,
+            "health": -4
+          },
+          "next": "teenage"
+        },
+        {
+          "id": "friends",
+          "text": "广交朋友，练习表达",
+          "delta": {
+            "charm": 12,
+            "wisdom": 3
+          },
+          "next": "teenage"
+        },
+        {
+          "id": "trade",
+          "text": "倒卖贴纸，赚第一桶金",
+          "delta": {
+            "wealth": 16,
+            "charm": 2
+          },
+          "next": "teenage"
+        }
+      ]
+    },
+    {
+      "id": "teenage",
+      "title": "第 18 岁：成人门槛",
+      "text": "高考、工作、创业的影子同时出现。你必须决定第一段成年人生的重心。",
+      "artKey": "teenage",
+      "options": [
+        {
+          "id": "university",
+          "text": "冲刺大学",
+          "delta": {
+            "wisdom": 18,
+            "wealth": -8,
+            "health": -6
+          },
+          "next": "career"
+        },
+        {
+          "id": "work",
+          "text": "早点工作攒钱",
+          "delta": {
+            "wealth": 20,
+            "wisdom": 4,
+            "health": -8
+          },
+          "next": "career"
+        },
+        {
+          "id": "risk",
+          "text": "孤注一掷创业",
+          "delta": {
+            "wealth": -12,
+            "wisdom": 8,
+            "charm": 6,
+            "health": -10
+          },
+          "randomPool": "riskEvents"
+        }
+      ]
+    },
+    {
+      "id": "risk_success",
+      "title": "第 22 岁：冒险成功",
+      "text": "你的小项目意外跑通，虽然每天都很累，但账户余额第一次让你觉得命运有了松动。",
+      "artKey": "risk_success",
+      "weight": 4,
+      "tags": [
+        "riskEvents"
+      ],
+      "options": [
+        {
+          "id": "scale",
+          "text": "扩大规模",
+          "delta": {
+            "wealth": 30,
+            "wisdom": 6,
+            "health": -10
+          },
+          "next": "career"
+        }
+      ]
+    },
+    {
+      "id": "risk_fail",
+      "title": "第 22 岁：冒险失败",
+      "text": "合伙人撤退，账面资金见底。你没有输掉全部人生，但确实要从低处重新整理。",
+      "artKey": "risk_fail",
+      "weight": 6,
+      "tags": [
+        "riskEvents"
+      ],
+      "options": [
+        {
+          "id": "recover",
+          "text": "复盘失败，先找工作",
+          "delta": {
+            "wealth": -10,
+            "wisdom": 10,
+            "health": -4
+          },
+          "next": "career"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "第 30 岁：人生中盘",
+      "text": "你逐渐拥有稳定的社会身份。接下来，是追逐更大的财富，还是照看自己的身心？",
+      "artKey": "career",
+      "options": [
+        {
+          "id": "ambition",
+          "text": "全力冲事业",
+          "delta": {
+            "wealth": 28,
+            "wisdom": 8,
+            "health": -18
+          },
+          "next": "final"
+        },
+        {
+          "id": "balance",
+          "text": "保持节奏，认真生活",
+          "delta": {
+            "health": 16,
+            "charm": 8,
+            "wealth": 8
+          },
+          "next": "final"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "title": "第 60 岁：回望",
+      "text": "你站在这一世的傍晚，回看一路上的选择。也许不是完美人生，但它确实属于你。",
+      "artKey": "final",
+      "options": [
+        {
+          "id": "finish",
+          "text": "查看这一世结算",
+          "next": "ending"
+        }
+      ]
+    }
+  ]
+}

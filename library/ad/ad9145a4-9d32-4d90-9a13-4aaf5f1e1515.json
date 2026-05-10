@@ -1,0 +1,14 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "init_stats",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "json": {
+    "life": 1,
+    "wealth": 30,
+    "wisdom": 20,
+    "charm": 20,
+    "health": 70
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "__type__": "cc.JsonAsset",
+  "_name": "endings",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "json": [
+    {
+      "id": "death_health",
+      "title": "过劳人生",
+      "text": "你的身体过早透支，这一世被迫提前收束。",
+      "condition": "health <= 0",
+      "rank": "D",
+      "artKey": "ending"
+    },
+    {
+      "id": "legend",
+      "title": "人间传奇",
+      "text": "财富、智慧、魅力与健康都被你经营到高位，这一世足够耀眼。",
+      "condition": "eventId == \"ending\" && wealth >= 80 && wisdom >= 60 && charm >= 40 && health >= 40",
+      "rank": "S",
+      "artKey": "ending"
+    },
+    {
+      "id": "scholar",
+      "title": "清醒的一生",
+      "text": "你未必拥有最多财富，但智慧让你不断做出更稳的选择。",
+      "condition": "eventId == \"ending\" && wisdom >= 60",
+      "rank": "A",
+      "artKey": "ending"
+    },
+    {
+      "id": "ordinary",
+      "title": "普通但完整",
+      "text": "这一世没有惊天动地，却也留下了自己的重量。",
+      "condition": "eventId == \"ending\"",
+      "rank": "B",
+      "artKey": "ending"
+    }
+  ]
+}

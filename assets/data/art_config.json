@@ -1,0 +1,70 @@
+{
+  "defaultArtKey": "birth",
+  "endingArtKey": "ending",
+  "entries": [
+    {
+      "key": "birth",
+      "name": "初生晨光",
+      "path": "assets/art/backgrounds/birth.svg",
+      "mood": "温暖、重新开始、希望",
+      "primaryColor": "#f8d7a8",
+      "accentColor": "#6f956c"
+    },
+    {
+      "key": "childhood",
+      "name": "童年校园",
+      "path": "assets/art/backgrounds/childhood.svg",
+      "mood": "轻松、探索、成长",
+      "primaryColor": "#e7f0ef",
+      "accentColor": "#cc7f5d"
+    },
+    {
+      "key": "teenage",
+      "name": "成人门槛",
+      "path": "assets/art/backgrounds/teenage.svg",
+      "mood": "选择、压力、方向",
+      "primaryColor": "#d8e8f2",
+      "accentColor": "#395f75"
+    },
+    {
+      "key": "risk_success",
+      "name": "冒险成功",
+      "path": "assets/art/backgrounds/risk_success.svg",
+      "mood": "突破、兴奋、上升",
+      "primaryColor": "#e6eef4",
+      "accentColor": "#4f9f72"
+    },
+    {
+      "key": "risk_fail",
+      "name": "冒险失败",
+      "path": "assets/art/backgrounds/risk_fail.svg",
+      "mood": "挫败、复盘、低谷",
+      "primaryColor": "#efe9df",
+      "accentColor": "#c65b55"
+    },
+    {
+      "key": "career",
+      "name": "人生中盘",
+      "path": "assets/art/backgrounds/career.svg",
+      "mood": "稳定、权衡、责任",
+      "primaryColor": "#e8edf0",
+      "accentColor": "#7f5b48"
+    },
+    {
+      "key": "final",
+      "name": "晚年回望",
+      "path": "assets/art/backgrounds/final.svg",
+      "mood": "回望、沉静、总结",
+      "primaryColor": "#e8c183",
+      "accentColor": "#536b66"
+    },
+    {
+      "key": "ending",
+      "name": "结算海报",
+      "path": "assets/art/posters/ending.svg",
+      "mood": "评价、纪念、分享",
+      "primaryColor": "#f4efe4",
+      "accentColor": "#f0c76f"
+    }
+  ]
+}

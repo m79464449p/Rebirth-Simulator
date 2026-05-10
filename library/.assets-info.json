@@ -1,0 +1,265 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "data.meta": {
+      "time": 1778389926702.5813
+    },
+    "scenes.meta": {
+      "time": 1778389926702.6462
+    },
+    "scripts.meta": {
+      "time": 1778389926702.7156
+    },
+    "scripts/config.meta": {
+      "time": 1778389926702.7603
+    },
+    "scripts/core.meta": {
+      "time": 1778389926702.8032
+    },
+    "scripts/platform.meta": {
+      "time": 1778389926703.0298
+    },
+    "scripts/storage.meta": {
+      "time": 1778389926703.1492
+    },
+    "scripts/ui.meta": {
+      "time": 1778389926703.2517
+    },
+    "scripts/config/DemoData.ts.meta": {
+      "time": 1778389926706.5183
+    },
+    "scripts/config/GameTypes.ts.meta": {
+      "time": 1778389926707.4119
+    },
+    "scripts/core/ConditionParser.ts.meta": {
+      "time": 1778389926707.5593
+    },
+    "scripts/core/EventEngine.ts.meta": {
+      "time": 1778389926707.7083
+    },
+    "scripts/core/GameController.ts.meta": {
+      "time": 1778389926707.9255
+    },
+    "scripts/core/StateManager.ts.meta": {
+      "time": 1778389926712.2322
+    },
+    "scripts/platform/PlatformBridge.ts.meta": {
+      "time": 1778389926712.996
+    },
+    "scripts/storage/CryptoService.ts.meta": {
+      "time": 1778389926713.1475
+    },
+    "scripts/storage/SaveSystem.ts.meta": {
+      "time": 1778389926713.636
+    },
+    "scripts/ui/MainGameView.ts.meta": {
+      "time": 1778389926713.7366
+    },
+    "data": {
+      "time": 1778391006511.939,
+      "uuid": "e68045c8-bbb2-4484-8431-b3d9826aba1c"
+    },
+    "scenes": {
+      "time": 1778390161349.8027,
+      "uuid": "db88df6f-f168-4e7a-8bf6-37d9e7b815a9"
+    },
+    "scripts": {
+      "time": 1778389926700.968,
+      "uuid": "0e532c05-5d00-45f4-b29b-462259a68d39"
+    },
+    "scripts/config": {
+      "time": 1778391438068.798,
+      "uuid": "c126831d-c9e7-45f8-bef1-99ac08ebed82"
+    },
+    "scripts/core": {
+      "time": 1778389926701.3572,
+      "uuid": "cfb0fff1-d713-487e-90da-a4041f06ab97"
+    },
+    "scripts/platform": {
+      "time": 1778389926701.4478,
+      "uuid": "ce2f4434-6d4b-492f-9ccb-aecdba128e99"
+    },
+    "scripts/storage": {
+      "time": 1778389926701.589,
+      "uuid": "d1531a7b-e1a1-4d19-8ce9-80910407f081"
+    },
+    "scripts/ui": {
+      "time": 1778389926701.6523,
+      "uuid": "722d271e-eef6-44a4-babf-db2d35e98ab7"
+    },
+    "scripts/config/DemoData.ts": {
+      "time": 1778390861080.3567,
+      "uuid": "a928db47-0b48-4c4b-befe-7aa7a479b25e"
+    },
+    "scripts/config/GameTypes.ts": {
+      "time": 1778391139493.0137,
+      "uuid": "f5905138-0441-4395-a0d6-c0b0d384c985"
+    },
+    "scripts/core/ConditionParser.ts": {
+      "time": 1778389776588.18,
+      "uuid": "b775aa19-64b4-4ec8-913d-0c7144819547"
+    },
+    "scripts/core/EventEngine.ts": {
+      "time": 1778389776642.4963,
+      "uuid": "dd0dfe48-5fc3-4219-a0fe-4c4354c6eaa9"
+    },
+    "scripts/core/GameController.ts": {
+      "time": 1778391139594.5437,
+      "uuid": "0823ab48-5994-4110-a23d-a860d2743f2e"
+    },
+    "scripts/core/StateManager.ts": {
+      "time": 1778389776694.1724,
+      "uuid": "f21ada9f-fa83-4cbb-805e-bac9e61dc106"
+    },
+    "scripts/platform/PlatformBridge.ts": {
+      "time": 1778389776844.6013,
+      "uuid": "98e99bf6-1898-4cd2-a99e-89752235dd3a"
+    },
+    "scripts/storage/CryptoService.ts": {
+      "time": 1778389776751.198,
+      "uuid": "df2355ac-e5ed-4744-926d-de6558ee3ea5"
+    },
+    "scripts/storage/SaveSystem.ts": {
+      "time": 1778389822812.895,
+      "uuid": "d4fc63e5-bc63-4f35-be6f-f88a8851badf"
+    },
+    "scripts/ui/MainGameView.ts": {
+      "time": 1778390966240.7322,
+      "uuid": "c74615a5-1240-47f5-9777-5faf178bb8b8"
+    },
+    "data/endings.json.meta": {
+      "time": 1778389926719.7043
+    },
+    "data/events.json.meta": {
+      "time": 1778389926720.0728
+    },
+    "data/init_stats.json.meta": {
+      "time": 1778389926719.8445
+    },
+    "data/endings.json": {
+      "time": 1778390876250.6628,
+      "uuid": "3c22e94a-bc90-4a81-8e46-5246e6d3729e"
+    },
+    "data/init_stats.json": {
+      "time": 1778389776984.7593,
+      "uuid": "ad9145a4-9d32-4d90-9a13-4aaf5f1e1515"
+    },
+    "data/events.json": {
+      "time": 1778390876199.495,
+      "uuid": "f8612558-bb95-4ce8-a1b8-1112f6727f06"
+    },
+    "scenes/Main.scene.meta": {
+      "time": 1778390161349.8667
+    },
+    "scenes/Main.scene": {
+      "time": 1778390884002.159,
+      "uuid": "a08b5d8b-136d-4d71-b51d-6a6d8f7b48ef"
+    },
+    "art.meta": {
+      "time": 1778391006511.602
+    },
+    "art/backgrounds.meta": {
+      "time": 1778391006511.6562
+    },
+    "art/characters.meta": {
+      "time": 1778391006511.6987
+    },
+    "art/posters.meta": {
+      "time": 1778391006511.7424
+    },
+    "art": {
+      "time": 1778391006511.8706,
+      "uuid": "2bf6a9c3-9098-49b1-b383-5f386bf797fe"
+    },
+    "art/backgrounds": {
+      "time": 1778391006512.4355,
+      "uuid": "3ba8d8a5-0e8b-411b-a451-d79d191859b2"
+    },
+    "art/characters": {
+      "time": 1778390781641.0288,
+      "uuid": "8652bb64-951a-465a-b8fb-3ea647ef4913"
+    },
+    "art/posters": {
+      "time": 1778391006512.5024,
+      "uuid": "113e7053-8d33-4dd6-a170-7ade399b4802"
+    },
+    "art/README.md.meta": {
+      "time": 1778391006517.1875
+    },
+    "data/art_config.json.meta": {
+      "time": 1778391006517.515
+    },
+    "art/backgrounds/birth.svg.meta": {
+      "time": 1778391006518.4934
+    },
+    "art/backgrounds/career.svg.meta": {
+      "time": 1778391006519.89
+    },
+    "art/backgrounds/childhood.svg.meta": {
+      "time": 1778391006519.137
+    },
+    "art/backgrounds/final.svg.meta": {
+      "time": 1778391006521.9224
+    },
+    "art/backgrounds/risk_fail.svg.meta": {
+      "time": 1778391006520.8384
+    },
+    "art/backgrounds/risk_success.svg.meta": {
+      "time": 1778391006523.2583
+    },
+    "art/backgrounds/teenage.svg.meta": {
+      "time": 1778391006524.1018
+    },
+    "art/posters/ending.svg.meta": {
+      "time": 1778391006523.3716
+    },
+    "art/README.md": {
+      "time": 1778390816855.2454,
+      "uuid": "a35ec8ea-faba-4ea9-9ef6-96dfa19a4497"
+    },
+    "data/art_config.json": {
+      "time": 1778390861235.6443,
+      "uuid": "532b79d9-2b7b-42ce-a809-2c71c5309027"
+    },
+    "art/backgrounds/birth.svg": {
+      "time": 1778390816505.0413,
+      "uuid": "3c21e6cd-35b7-489c-b729-004f6c2801e1"
+    },
+    "art/backgrounds/childhood.svg": {
+      "time": 1778390816555.2234,
+      "uuid": "6f6eb5de-077c-4c2b-bc98-b4a6e2f82438"
+    },
+    "art/backgrounds/career.svg": {
+      "time": 1778390816726.1687,
+      "uuid": "e63d4251-627e-4fab-a178-145578b2aab1"
+    },
+    "art/backgrounds/risk_fail.svg": {
+      "time": 1778390816684.8503,
+      "uuid": "2d837893-b934-49d9-8d22-ad8427600776"
+    },
+    "art/backgrounds/final.svg": {
+      "time": 1778390816767.833,
+      "uuid": "949da6b0-f024-4254-ba4d-6a4cc9dc66dc"
+    },
+    "art/backgrounds/risk_success.svg": {
+      "time": 1778390816642.5354,
+      "uuid": "18857d35-bac8-448d-81ba-c90b28453690"
+    },
+    "art/posters/ending.svg": {
+      "time": 1778390816812.4734,
+      "uuid": "ae2a0df1-9170-452d-bdb0-1fb0dc994be0"
+    },
+    "art/backgrounds/teenage.svg": {
+      "time": 1778390816601.7798,
+      "uuid": "84d673f6-5be4-4789-8a8f-198f0e35ddcc"
+    },
+    "scripts/config/GameDataLoader.ts": {
+      "time": 1778391156918.232,
+      "uuid": "2d2bb9e6-8f0c-4542-86e0-47bb5eceb67b"
+    },
+    "scripts/config/GameDataLoader.ts.meta": {
+      "time": 1778391438070.4336
+    }
+  },
+  "missing": {}
+}

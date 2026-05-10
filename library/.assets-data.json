@@ -1,0 +1,219 @@
+{
+  "e68045c8-bbb2-4484-8431-b3d9826aba1c": {
+    "url": "db://assets/data",
+    "value": {},
+    "versionCode": 1
+  },
+  "db88df6f-f168-4e7a-8bf6-37d9e7b815a9": {
+    "url": "db://assets/scenes",
+    "value": {},
+    "versionCode": 1
+  },
+  "0e532c05-5d00-45f4-b29b-462259a68d39": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c126831d-c9e7-45f8-bef1-99ac08ebed82": {
+    "url": "db://assets/scripts/config",
+    "value": {},
+    "versionCode": 1
+  },
+  "cfb0fff1-d713-487e-90da-a4041f06ab97": {
+    "url": "db://assets/scripts/core",
+    "value": {},
+    "versionCode": 1
+  },
+  "ce2f4434-6d4b-492f-9ccb-aecdba128e99": {
+    "url": "db://assets/scripts/platform",
+    "value": {},
+    "versionCode": 1
+  },
+  "d1531a7b-e1a1-4d19-8ce9-80910407f081": {
+    "url": "db://assets/scripts/storage",
+    "value": {},
+    "versionCode": 1
+  },
+  "722d271e-eef6-44a4-babf-db2d35e98ab7": {
+    "url": "db://assets/scripts/ui",
+    "value": {},
+    "versionCode": 1
+  },
+  "a928db47-0b48-4c4b-befe-7aa7a479b25e": {
+    "url": "db://assets/scripts/config/DemoData.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f5905138-0441-4395-a0d6-c0b0d384c985": {
+    "url": "db://assets/scripts/config/GameTypes.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "b775aa19-64b4-4ec8-913d-0c7144819547": {
+    "url": "db://assets/scripts/core/ConditionParser.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "dd0dfe48-5fc3-4219-a0fe-4c4354c6eaa9": {
+    "url": "db://assets/scripts/core/EventEngine.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "0823ab48-5994-4110-a23d-a860d2743f2e": {
+    "url": "db://assets/scripts/core/GameController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f21ada9f-fa83-4cbb-805e-bac9e61dc106": {
+    "url": "db://assets/scripts/core/StateManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "98e99bf6-1898-4cd2-a99e-89752235dd3a": {
+    "url": "db://assets/scripts/platform/PlatformBridge.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "df2355ac-e5ed-4744-926d-de6558ee3ea5": {
+    "url": "db://assets/scripts/storage/CryptoService.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "d4fc63e5-bc63-4f35-be6f-f88a8851badf": {
+    "url": "db://assets/scripts/storage/SaveSystem.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c74615a5-1240-47f5-9777-5faf178bb8b8": {
+    "url": "db://assets/scripts/ui/MainGameView.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "3c22e94a-bc90-4a81-8e46-5246e6d3729e": {
+    "url": "db://assets/data/endings.json",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f8612558-bb95-4ce8-a1b8-1112f6727f06": {
+    "url": "db://assets/data/events.json",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ad9145a4-9d32-4d90-9a13-4aaf5f1e1515": {
+    "url": "db://assets/data/init_stats.json",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a08b5d8b-136d-4d71-b51d-6a6d8f7b48ef": {
+    "url": "db://assets/scenes/Main.scene",
+    "value": {
+      "depends": [],
+      "dependScripts": [
+        "0823ab48-5994-4110-a23d-a860d2743f2e",
+        "c74615a5-1240-47f5-9777-5faf178bb8b8"
+      ]
+    },
+    "versionCode": 2
+  },
+  "2bf6a9c3-9098-49b1-b383-5f386bf797fe": {
+    "url": "db://assets/art",
+    "value": {},
+    "versionCode": 1
+  },
+  "3ba8d8a5-0e8b-411b-a451-d79d191859b2": {
+    "url": "db://assets/art/backgrounds",
+    "value": {},
+    "versionCode": 1
+  },
+  "8652bb64-951a-465a-b8fb-3ea647ef4913": {
+    "url": "db://assets/art/characters",
+    "value": {},
+    "versionCode": 1
+  },
+  "113e7053-8d33-4dd6-a170-7ade399b4802": {
+    "url": "db://assets/art/posters",
+    "value": {},
+    "versionCode": 1
+  },
+  "a35ec8ea-faba-4ea9-9ef6-96dfa19a4497": {
+    "url": "db://assets/art/README.md",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "532b79d9-2b7b-42ce-a809-2c71c5309027": {
+    "url": "db://assets/data/art_config.json",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3c21e6cd-35b7-489c-b729-004f6c2801e1": {
+    "url": "db://assets/art/backgrounds/birth.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e63d4251-627e-4fab-a178-145578b2aab1": {
+    "url": "db://assets/art/backgrounds/career.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6f6eb5de-077c-4c2b-bc98-b4a6e2f82438": {
+    "url": "db://assets/art/backgrounds/childhood.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "949da6b0-f024-4254-ba4d-6a4cc9dc66dc": {
+    "url": "db://assets/art/backgrounds/final.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2d837893-b934-49d9-8d22-ad8427600776": {
+    "url": "db://assets/art/backgrounds/risk_fail.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "18857d35-bac8-448d-81ba-c90b28453690": {
+    "url": "db://assets/art/backgrounds/risk_success.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "84d673f6-5be4-4789-8a8f-198f0e35ddcc": {
+    "url": "db://assets/art/backgrounds/teenage.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ae2a0df1-9170-452d-bdb0-1fb0dc994be0": {
+    "url": "db://assets/art/posters/ending.svg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2d2bb9e6-8f0c-4542-86e0-47bb5eceb67b": {
+    "url": "db://assets/scripts/config/GameDataLoader.ts",
+    "value": {},
+    "versionCode": 1
+  }
+}

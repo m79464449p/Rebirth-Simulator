@@ -1,0 +1,11 @@
+5-10-2026 13:37:14 - log: Load engine in /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine
+5-10-2026 13:37:14 - log: Register native engine in /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine/native
+5-10-2026 13:37:14 - log: Request namespace: device-list
+5-10-2026 13:37:19 - log: [Scene] meshopt wasm decoder initialized
+5-10-2026 13:37:19 - log: [Scene] [box2d]:box2d wasm lib loaded.
+5-10-2026 13:37:19 - log: [Scene] [bullet]:bullet wasm lib loaded.
+5-10-2026 13:37:19 - log: [Scene] [PHYSICS]: using builtin.
+5-10-2026 13:37:19 - log: [Scene] Cocos Creator v3.8.8
+5-10-2026 13:37:19 - log: [Scene] Using custom pipeline: Builtin
+5-10-2026 13:37:19 - log: [Scene] [PHYSICS]: switch from builtin to bullet.
+5-10-2026 13:37:19 - log: [Scene] [PHYSICS2D]: switch from builtin to box2d.

@@ -1,0 +1,12 @@
+{
+  "__version__": "1.3.9",
+  "buildConfig": {
+    "scenes": [
+      {
+        "url": "db://assets/scenes/Main.scene",
+        "uuid": "a08b5d8b-136d-4d71-b51d-6a6d8f7b48ef"
+      }
+    ],
+    "startScene": "a08b5d8b-136d-4d71-b51d-6a6d8f7b48ef"
+  }
+}
